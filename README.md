@@ -1,6 +1,6 @@
-## Grub - UberEats Clone
+## AfriRides
 
-Grub is a full-featured UberEats clone app template in Java/Kotlin for Android, iOS, Desktop & Web. It helps to build an elaborate cross-platform food delivery app such as UberEats, Foodpanda, GrubHub etc using the new CodeRad tools.
+AfriRides is a full-featured UberEats clone app template in Java/Kotlin for Android, iOS, Desktop & Web. It helps to build an elaborate cross-platform food delivery app such as UberEats, Foodpanda, GrubHub etc.
 
 <img src="https://sergeycodenameone.github.io/uber-eats-clone-banner.jpg" width="600"></img>
 
@@ -75,10 +75,10 @@ Or open in your favorite IDE that supports maven (Idea, VSCode, Eclipse, NetBean
 
 ## Further Reading
 
-- [Codename One](https://www.codenameone.com/)
-- [CodeRAD library](https://github.com/shannah/CodeRAD)
-- [RADChatApp](https://github.com/shannah/RADChatApp)
+- [midletechnologies](https://www.c.com/)
+- [CodeRAD library](https://github.com/hsppybiningu/CodeRAD)
+- [RADChatApp](https://github.com/happybiningu/RADChatApp)
 
 ## Credits
 
-- Created by Sergey Gerashenko, [Codename One](https://www.codenameone.com)
+- Created by Tinotenda Happy Biningu, [Codename One](https://www.codenameone.com)
